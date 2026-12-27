@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Números Animados para Site</title>
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="ghost" aria-hidden="true">0123456789</div>
+    <h1>Números <span class="hl">animados</span> para o seu site</h1>
+    <p class="lead">Contadores que sobem, dígitos que rolam igual caça-níquel, valores em reais, porcentagens e estatísticas de painel. Toque em <strong>Repetir</strong> para ver de novo e em <strong>Copiar código</strong> para levar o modelo pronto para o seu projeto.</p>
+    <div class="hero-stats">
+      <div class="hs"><b id="hs-modelos">32</b><span>modelos prontos</span></div>
+      <div class="hs"><b>5</b><span>categorias</span></div>
+      <div class="hs"><b>0</b><span>bibliotecas — só HTML, CSS e JS</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="toolbar-row">
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input id="busca" type="search" placeholder="Buscar modelo… ex.: odômetro, reais, porcentagem" aria-label="Buscar modelo" />
+      </div>
+      <button class="tool-btn" id="repetir-todos" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+        Repetir todos
+      </button>
+      <button class="tool-btn" id="tema" type="button" aria-label="Alternar tema claro e escuro">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+        <span id="tema-txt">Tema escuro</span>
+      </button>
+    </div>
+    <div class="chips" id="filtros" role="group" aria-label="Filtrar por categoria"></div>
+    <p class="count-line" id="contador-modelos" aria-live="polite"></p>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="grid" id="grade" aria-label="Modelos de números animados"></section>
+  <p class="empty" id="vazio">Nenhum modelo encontrado. Tente outra palavra ou limpe o filtro.</p>
+
+  <section class="howto" aria-labelledby="como-usar">
+    <h2 id="como-usar">Como usar no seu site</h2>
+    <p class="sub">Cada modelo é um trechinho completo e independente: funciona colando em qualquer página, sem instalar nada.</p>
+    <div class="steps">
+      <div class="step">
+        <span class="n">01</span>
+        <h3>Escolha e copie</h3>
+        <p>Ache o modelo que combina com a sua página e toque em <strong>Copiar código</strong>. Se quiser estudar antes, toque em <strong>Ver código</strong>.</p>
+      </div>
+      <div class="step">
+        <span class="n">02</span>
+        <h3>Cole no seu HTML</h3>
+        <p>Cole o código no lugar onde o número deve aparecer. Ele já vem com o HTML, o CSS e o JavaScript juntos, pronto para funcionar.</p>
+      </div>
+      <div class="step">
+        <span class="n">03</span>
+        <h3>Troque o valor</h3>
+        <p>Mude o número final no atributo <code>data-valor</code> (ou na variável indicada no código) e ajuste cores e tamanho no CSS do trecho.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Jonathan Fragoso — Números Animados para Site</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Código copiado!</div>
+
+<script src="script.js"></script>
+</body>
+</html>
